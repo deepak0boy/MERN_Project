@@ -59,7 +59,7 @@ A full-stack E-Commerce web application built using the **MERN Stack** (MongoDB,
 React Frontend
         │
         ▼
-   Axios HTTP Requests
+HTTP Requests
         │
         ▼
  Express.js REST APIs
@@ -209,10 +209,6 @@ NODE_ENV=development
 **Deepak Patidar**
 
 GitHub: https://github.com/deepak0boy
-
-LinkedIn: *(Add your LinkedIn profile link here)*
-
-Email: *(Add your email here)*
 
 ---
 
