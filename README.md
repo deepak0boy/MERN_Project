@@ -8,7 +8,6 @@ A full-stack E-Commerce web application built using the **MERN Stack** (MongoDB,
 - User Registration & Login
 - Secure JWT Authentication
 - Browse Products
-- Product Search
 - Product Categories
 - Product Details Page
 - Add to Cart
@@ -36,10 +35,8 @@ A full-stack E-Commerce web application built using the **MERN Stack** (MongoDB,
 - React.js
 - Redux Toolkit
 - React Router
-- Axios
 - HTML5
-- CSS3
-- Bootstrap
+- CSS
 
 ### Backend
 - Node.js
